@@ -3,7 +3,7 @@
 # Browser downloads are quarantined; on macOS 26/27 an unnotarized app can then
 # get stuck in a launch block. A download via curl carries no quarantine.
 set -euo pipefail
-URL="https://github.com/robinvonmises/nextcloud2immich/releases/download/latest/Nextcloud2Immich.dmg"
+URL="https://github.com/wayne-vo/nextcloud2immich/releases/download/latest/Nextcloud2Immich.dmg"
 WORK="$(mktemp -d)"
 trap 'hdiutil detach "$WORK/mnt" -quiet -force 2>/dev/null || true; rm -rf "$WORK"' EXIT
 
