@@ -21,7 +21,7 @@ Urlaub/Italien/Rom/IMG_0001.jpg  →  Album „Urlaub - Italien - Rom“
 
 ## Installation
 
-1. [Nextcloud2Immich.pkg](https://github.com/robinvonmises/nextcloud2immich/releases/download/latest/Nextcloud2Immich.pkg) laden und doppelklicken.
+1. [Nextcloud2Immich.pkg](https://github.com/wayne-vo/nextcloud2immich/releases/download/latest/Nextcloud2Immich.pkg) laden und doppelklicken.
 2. Falls macOS den Installer blockiert: Systemeinstellungen → Datenschutz & Sicherheit → „Trotzdem öffnen“, dann den Installer durchklicken.
 3. Die App liegt danach in „Programme“ und aktualisiert sich selbst.
 
@@ -29,7 +29,7 @@ Warum ein Installer statt DMG? Die App ist nicht von Apple notarisiert (kein Ent
 
 Notlösung für eine schon hängende App (Terminal):
 ```
-curl -fsSL https://raw.githubusercontent.com/robinvonmises/nextcloud2immich/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wayne-vo/nextcloud2immich/main/scripts/install.sh | bash
 ```
 
 Beim ersten Start in den Einstellungen eintragen:
